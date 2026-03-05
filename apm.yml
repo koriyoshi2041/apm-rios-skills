@@ -1,0 +1,13 @@
+name: rios-skills
+version: 0.1.0
+description: A collection of practical AI agent skills by Rios
+author: Rios (@koriyoshi2041)
+repository: https://github.com/koriyoshi2041/apm-rios-skills
+
+skills:
+  - yahoo-finance
+
+# Future skills to add:
+# - fabric-bridge
+# - alpha-finder
+# - weather
